@@ -4,8 +4,13 @@
   "version": "v3.2.0",
   "commit_sha": "9d298f4a34a19beb76876fe16bcd4aa6389bd42c",
   "url": "https://github.com/seemethere/upload-artifact-s3",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/seemethere/upload-artifact-s3/v3.2.0/sha256-e349308fcb9237b441c7b0a0303329991fb5202889a0130ae452d27cecd66985.tar.gz",
+    "sha256": "e349308fcb9237b441c7b0a0303329991fb5202889a0130ae452d27cecd66985",
+    "size_bytes": 1044911
+  }
 }
